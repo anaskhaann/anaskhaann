@@ -61,6 +61,6 @@
 <text x="380" y="360" fill="#24292f"><tspan class="keyColor">GitHub Stats</tspan></text>
 <text x="380" y="380" fill="#24292f"><tspan class="commentColor">————————————</tspan></text>
 <text x="380" y="400" fill="#24292f"><tspan class="keyColor">Repos</tspan>: <tspan class="valueColor" id="stat-repos">64</tspan> { <tspan class="keyColor">Contributed</tspan>: <tspan class="valueColor" id="stat-contrib">67</tspan> } | <tspan class="keyColor">Stars</tspan>: <tspan class="valueColor" id="stat-stars">5</tspan></text>
-<text x="380" y="420" fill="#24292f"><tspan class="keyColor">Commits</tspan>: <tspan class="valueColor" id="stat-commits">3339</tspan> | <tspan class="keyColor">Issues</tspan>: <tspan class="valueColor" id="stat-issues">41</tspan> | <tspan class="keyColor">PRs</tspan>: <tspan class="valueColor" id="stat-prs">34</tspan></text>
-<text x="380" y="440" fill="#24292f"><tspan class="keyColor">Lines of Code</tspan>: <tspan class="valueColor" id="stat-loc">2,932,312</tspan> ( <tspan class="addColor" id="stat-loc-add">3,814,259++</tspan>, <tspan class="delColor" id="stat-loc-del">881,947--</tspan> )</text>
+<text x="380" y="420" fill="#24292f"><tspan class="keyColor">Commits</tspan>: <tspan class="valueColor" id="stat-commits">4350</tspan> | <tspan class="keyColor">Issues</tspan>: <tspan class="valueColor" id="stat-issues">41</tspan> | <tspan class="keyColor">PRs</tspan>: <tspan class="valueColor" id="stat-prs">34</tspan></text>
+<text x="380" y="440" fill="#24292f"><tspan class="keyColor">Lines of Code</tspan>: <tspan class="valueColor" id="stat-loc">2,976,107</tspan> ( <tspan class="addColor" id="stat-loc-add">3,941,302++</tspan>, <tspan class="delColor" id="stat-loc-del">965,195--</tspan> )</text>
 </svg>
